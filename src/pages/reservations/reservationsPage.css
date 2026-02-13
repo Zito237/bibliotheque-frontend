@@ -1,0 +1,19 @@
+.reservations-page {
+  padding-bottom: var(--spacing-xl);
+}
+
+.quick-stats .stat-card.success .stat-value {
+  color: var(--secondary-color);
+}
+
+.reservation-filters {
+  background: var(--bg-primary);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.reservations-section {
+  min-height: 400px;
+}

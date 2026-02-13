@@ -1,0 +1,172 @@
+.dashboard-card {
+  background: var(--bg-primary);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: currentColor;
+  opacity: 0.8;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-md);
+}
+
+.card-icon {
+  font-size: 2rem;
+  color: currentColor;
+  opacity: 0.8;
+}
+
+.card-change {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.change-text {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.change-icon {
+  font-size: var(--font-size-sm);
+}
+
+.change-icon.positive {
+  color: var(--secondary-color);
+}
+
+.change-icon.negative {
+  color: var(--danger-color);
+}
+
+.change-icon.neutral {
+  color: var(--text-secondary);
+}
+
+.change-text.positive {
+  color: var(--secondary-color);
+}
+
+.change-text.negative {
+  color: var(--danger-color);
+}
+
+.card-content {
+  flex: 1;
+  margin-bottom: var(--spacing-md);
+}
+
+.card-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 var(--spacing-xs);
+  line-height: 1;
+  color: var(--text-primary);
+}
+
+.card-title {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: var(--font-size-sm);
+}
+
+.card-footer {
+  margin-top: auto;
+}
+
+.card-link {
+  color: currentColor;
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.card-link:hover {
+  opacity: 1;
+}
+
+.card-nolink {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  opacity: 0.6;
+}
+
+/* Couleurs des cartes */
+.card-primary {
+  color: var(--primary-color);
+}
+
+.card-secondary {
+  color: var(--secondary-color);
+}
+
+.card-success {
+  color: var(--secondary-color);
+}
+
+.card-danger {
+  color: var(--danger-color);
+}
+
+.card-warning {
+  color: var(--warning-color);
+}
+
+.card-info {
+  color: var(--info-color);
+}
+
+.card-purple {
+  color: #9b59b6;
+}
+
+@media (max-width: 768px) {
+  .card-value {
+    font-size: 1.75rem;
+  }
+  
+  .card-icon {
+    font-size: 1.75rem;
+  }
+}

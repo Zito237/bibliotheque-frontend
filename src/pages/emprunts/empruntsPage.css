@@ -1,0 +1,70 @@
+.emprunts-page {
+  padding-bottom: var(--spacing-xl);
+}
+
+.quick-stats .stat-card.warning {
+  border-left: 4px solid var(--warning-color);
+}
+
+.quick-stats .stat-card.warning .stat-value {
+  color: var(--warning-color);
+}
+
+.quick-stats .stat-card.success {
+  border-left: 4px solid var(--secondary-color);
+}
+
+.quick-stats .stat-card.success .stat-value {
+  color: var(--secondary-color);
+}
+
+.emprunt-filters {
+  background: var(--bg-primary);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.filter-tabs {
+  display: flex;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  flex: 1;
+  min-width: 150px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: none;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  transition: all 0.3s ease;
+}
+
+.filter-tab:hover {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.filter-tab.active {
+  background: var(--primary-color);
+  color: white;
+}
+
+.filter-controls {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.emprunts-section {
+  min-height: 400px;
+}
